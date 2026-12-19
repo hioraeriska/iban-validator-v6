@@ -1,8 +1,8 @@
 # Fastest Bulk IBAN Checksum Validator in Node
 
-![Competition](https://make.fun/badge/competition/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9)
-![Entrant](https://make.fun/badge/entrant/hioraeriska)
-![Repository](https://make.fun/badge/repo/iban-validator-v6)
+[![make.fun](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9.svg)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9)
+[![rank](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/hioraeriska/iban-validator-v6/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/hioraeriska/iban-validator-v6/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9)
 
 Single-pass asm.js pair-table IBAN validator: peeled four-character head,
 digit pairs folded through a byte table, letters folded by value, spaces
